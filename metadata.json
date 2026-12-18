@@ -1,0 +1,6 @@
+{
+  "name": "Warga Digital",
+  "description": "Aplikasi Sistem Warga Digital untuk manajemen iuran, kas, ronda, jimpitan, layanan surat, keamanan, pemilu, dan komunitas RT/RW.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
